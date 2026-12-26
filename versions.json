@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T15:40:00+08:00",
+  "updated_at": "2026-12-26T15:50:00+08:00",
   "apps": {
     "LaunchOS": {
       "version": "1.1.0",
@@ -13,8 +13,29 @@
       "version": "1.0.0",
       "build": 1,
       "release_date": "2026-12-26",
-      "notes": "初始版本",
+      "notes": "新增统一检查更新入口（菜单栏与关于窗口）。",
       "download_url": "https://github.com/Bart222333/WinTab/releases"
+    },
+    "ManJuan": {
+      "version": "1.1.8",
+      "build": 10,
+      "release_date": "2026-12-26",
+      "notes": "iOS 与 Android 更新检查接入公开清单，私有仓库也能正常检测新版。",
+      "download_url": "https://github.com/Bart222333/ManJuan/releases"
+    },
+    "SubPulse": {
+      "version": "1.6.2",
+      "build": 9,
+      "release_date": "2026-12-26",
+      "notes": "三端（macOS / iOS / Android）自带更新检查。",
+      "download_url": "https://github.com/Bart222333/SubPulse/releases"
+    },
+    "sonata": {
+      "version": "0.2.2",
+      "build": 2,
+      "release_date": "2026-12-26",
+      "notes": "iOS 与 Android 自带更新检查。",
+      "download_url": "https://github.com/Bart222333/sonata/releases"
     },
     "MemosApp": {
       "version": "1.0.0",
@@ -22,27 +43,6 @@
       "release_date": "2026-12-26",
       "notes": "初始版本",
       "download_url": "https://github.com/Bart222333/MemosApp/releases"
-    },
-    "SubPulse": {
-      "version": "1.0.0",
-      "build": 1,
-      "release_date": "2026-12-26",
-      "notes": "初始版本",
-      "download_url": "https://github.com/Bart222333/SubPulse/releases"
-    },
-    "ManJuan": {
-      "version": "1.0.0",
-      "build": 1,
-      "release_date": "2026-12-26",
-      "notes": "初始版本",
-      "download_url": "https://github.com/Bart222333/ManJuan/releases"
-    },
-    "sonata": {
-      "version": "1.0.0",
-      "build": 1,
-      "release_date": "2026-12-26",
-      "notes": "初始版本",
-      "download_url": "https://github.com/Bart222333/sonata/releases"
     }
   }
 }
