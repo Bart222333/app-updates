@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-26T15:40:00+08:00",
+  "apps": {
+    "LaunchOS": {
+      "version": "1.1.0",
+      "build": 2,
+      "release_date": "2026-12-26",
+      "notes": "新增检查更新功能（支持自动静默检测与手动检查更新），切用固定本地代码签名。",
+      "download_url": "https://github.com/Bart222333/LaunchOS/releases"
+    },
+    "WinTab": {
+      "version": "1.0.0",
+      "build": 1,
+      "release_date": "2026-12-26",
+      "notes": "初始版本",
+      "download_url": "https://github.com/Bart222333/WinTab/releases"
+    },
+    "MemosApp": {
+      "version": "1.0.0",
+      "build": 1,
+      "release_date": "2026-12-26",
+      "notes": "初始版本",
+      "download_url": "https://github.com/Bart222333/MemosApp/releases"
+    },
+    "SubPulse": {
+      "version": "1.0.0",
+      "build": 1,
+      "release_date": "2026-12-26",
+      "notes": "初始版本",
+      "download_url": "https://github.com/Bart222333/SubPulse/releases"
+    },
+    "ManJuan": {
+      "version": "1.0.0",
+      "build": 1,
+      "release_date": "2026-12-26",
+      "notes": "初始版本",
+      "download_url": "https://github.com/Bart222333/ManJuan/releases"
+    },
+    "sonata": {
+      "version": "1.0.0",
+      "build": 1,
+      "release_date": "2026-12-26",
+      "notes": "初始版本",
+      "download_url": "https://github.com/Bart222333/sonata/releases"
+    }
+  }
+}
