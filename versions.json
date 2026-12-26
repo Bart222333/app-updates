@@ -50,6 +50,13 @@
       "release_date": "2026-12-26",
       "notes": "初始版本",
       "download_url": "https://github.com/Bart222333/MemosApp/releases"
+    },
+    "BenClean": {
+      "version": "1.0.0",
+      "build": 1,
+      "release_date": "2026-12-26",
+      "notes": "首个版本：垃圾清理与卸载软件（参考 CleanMyMac 逆向裁剪）。",
+      "download_url": "https://github.com/Bart222333/BenClean/releases"
     }
   }
 }
