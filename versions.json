@@ -9,6 +9,13 @@
       "notes": "新增检查更新功能（支持自动静默检测与手动检查更新），切用固定本地代码签名。",
       "download_url": "https://github.com/Bart222333/LaunchOS/releases"
     },
+    "BENTV": {
+      "version": "1.0.0",
+      "build": 1,
+      "release_date": "2026-12-26",
+      "notes": "初版：APTV 1.4.2（MacKed 破解版）个人自用改造；内置检查更新入口。",
+      "download_url": "https://github.com/Bart222333/BENTV/releases"
+    },
     "WinTab": {
       "version": "1.0.0",
       "build": 1,
