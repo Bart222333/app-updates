@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T15:50:00+08:00",
+  "updated_at": "2026-12-27T13:20:00+08:00",
   "apps": {
     "LaunchOS": {
       "version": "1.1.0",
       "build": 2,
-      "release_date": "2026-12-26",
-      "notes": "新增检查更新功能（支持自动静默检测与手动检查更新），切用固定本地代码签名。",
+      "release_date": "2026-12-27",
+      "notes": "新增检查更新功能（支持自动静默检测与手动检查更新），切用固定本地代码签名，提供 ARM64 与 Universal (x86_64/arm64) 双架构包。",
       "download_url": "https://github.com/Bart222333/LaunchOS/releases"
     },
     "BENTV": {
       "version": "1.0.0",
       "build": 1,
-      "release_date": "2026-12-26",
-      "notes": "初版：APTV 1.4.2（MacKed 破解版）个人自用改造；内置检查更新入口。",
+      "release_date": "2026-12-27",
+      "notes": "初版：APTV 1.4.2 个人自用改造；内置检查更新入口，提供 ARM64 与 Universal (x86_64/arm64) 双架构包。",
       "download_url": "https://github.com/Bart222333/BENTV/releases"
     },
     "WinTab": {
-      "version": "1.0.0",
-      "build": 1,
-      "release_date": "2026-12-26",
-      "notes": "新增统一检查更新入口（菜单栏与关于窗口）。",
+      "version": "1.1.0",
+      "build": 2,
+      "release_date": "2026-12-27",
+      "notes": "Liquid Glass 视觉与窗口吸附设置升级，内置统一检查更新入口，提供 ARM64 与 Universal (x86_64/arm64) 双架构包。",
       "download_url": "https://github.com/Bart222333/WinTab/releases"
     },
     "ManJuan": {
@@ -31,10 +31,10 @@
       "download_url": "https://github.com/Bart222333/ManJuan/releases"
     },
     "SubPulse": {
-      "version": "1.6.2",
-      "build": 9,
-      "release_date": "2026-12-26",
-      "notes": "三端（macOS / iOS / Android）自带更新检查。",
+      "version": "1.6.3",
+      "build": 10,
+      "release_date": "2026-12-27",
+      "notes": "三端同步优化，macOS 端新增 ARM64 与 Universal (x86_64/arm64) 双架构包支持。",
       "download_url": "https://github.com/Bart222333/SubPulse/releases"
     },
     "sonata": {
@@ -47,16 +47,23 @@
     "MemosApp": {
       "version": "1.0.0",
       "build": 1,
-      "release_date": "2026-12-26",
-      "notes": "初始版本",
+      "release_date": "2026-12-27",
+      "notes": "初始版本，支持固定本地代码签名与 ARM64 / Universal (x86_64/arm64) 双架构包。",
       "download_url": "https://github.com/Bart222333/MemosApp/releases"
     },
     "BenClean": {
+      "version": "1.0.1",
+      "build": 2,
+      "release_date": "2026-12-27",
+      "notes": "垃圾清理与卸载工具 v1.0.1：提权防注入加固与分级删除，支持 ARM64 与 Universal (x86_64/arm64) 双架构包。",
+      "download_url": "https://github.com/Bart222333/BenClean/releases"
+    },
+    "iStatus": {
       "version": "1.0.0",
       "build": 1,
-      "release_date": "2026-12-26",
-      "notes": "首个版本：垃圾清理与卸载软件（参考 CleanMyMac 逆向裁剪）。",
-      "download_url": "https://github.com/Bart222333/BenClean/releases"
+      "release_date": "2026-12-27",
+      "notes": "冰川钛蓝 Pro 深度美化、极简全中文菜单栏、自定义关于窗口、零启动动画与蓝牙 TCC 卡顿根治（基线 7.3 build 2282），支持 ARM64 与 Universal (x86_64/arm64) 双架构补丁与打包。",
+      "download_url": "https://github.com/Bart222333/iStatus"
     }
   }
 }
