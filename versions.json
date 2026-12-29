@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T19:45:00+08:00",
+  "updated_at": "2026-12-29T09:00:00+08:00",
   "apps": {
+    "BenLaunch": {
+      "version": "1.1.0",
+      "build": 2,
+      "release_date": "2026-12-28",
+      "notes": "全量更名 BenLaunch（兼容旧 LaunchOS 数据自动迁移），新增搜索框免快捷键直贴路径定位访达、检查更新与固定本地代码签名。",
+      "download_url": "https://github.com/Bart222333/LaunchOS/releases"
+    },
     "LaunchOS": {
       "version": "1.1.0",
       "build": 2,
