@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T09:00:00+08:00",
+  "updated_at": "2026-12-29T22:47:35+08:00",
   "apps": {
     "BenLaunch": {
       "version": "1.1.0",
@@ -31,18 +31,24 @@
       "download_url": "https://github.com/Bart222333/WinTab/releases"
     },
     "ManJuan": {
-      "version": "1.1.8",
-      "build": 10,
-      "release_date": "2026-12-26",
-      "notes": "iOS 与 Android 更新检查接入公开清单，私有仓库也能正常检测新版。",
-      "download_url": "https://github.com/Bart222333/ManJuan/releases"
+      "version": "1.1.9",
+      "build": 11,
+      "release_date": "2026-12-29",
+      "notes": "iOS/Android WebDAV 同步支持仅填根目录并自动补全协议头与 /ManJuan/manjuan_sync.json，上传前自动 MKCOL；双端更新检查兜底至公开清单避免私有仓库 404。",
+      "download_url": "https://github.com/Bart222333/app-updates/releases/tag/ManJuan-v1.1.9",
+      "apk_url": "https://github.com/Bart222333/app-updates/releases/download/ManJuan-v1.1.9/ManJuan.apk",
+      "ipa_url": "https://github.com/Bart222333/app-updates/releases/download/ManJuan-v1.1.9/ManJuan.ipa"
     },
     "SubPulse": {
-      "version": "1.6.3",
-      "build": 10,
-      "release_date": "2026-12-27",
-      "notes": "三端同步优化，macOS 端新增 ARM64 与 Universal (x86_64/arm64) 双架构包支持。",
-      "download_url": "https://github.com/Bart222333/SubPulse/releases"
+      "version": "1.7.1",
+      "build": 12,
+      "release_date": "2026-12-29",
+      "notes": "已更名为 BenSub（保留旧键兼容），详见 BenSub v1.7.1。",
+      "download_url": "https://github.com/Bart222333/app-updates/releases/tag/BenSub-v1.7.1",
+      "macos_arm64_url": "https://github.com/Bart222333/app-updates/releases/download/BenSub-v1.7.1/BenSub-arm64.app.zip",
+      "macos_universal_url": "https://github.com/Bart222333/app-updates/releases/download/BenSub-v1.7.1/BenSub-Universal.app.zip",
+      "apk_url": "https://github.com/Bart222333/app-updates/releases/download/BenSub-v1.7.1/BenSub.apk",
+      "ipa_url": "https://github.com/Bart222333/app-updates/releases/download/BenSub-v1.7.1/BenSub.ipa"
     },
     "sonata": {
       "version": "0.2.2",
@@ -71,6 +77,26 @@
       "release_date": "2026-12-27",
       "notes": "冰川钛蓝 Pro 深度美化、极简全中文菜单栏、自定义关于窗口、零启动动画与蓝牙 TCC 卡顿根治（基线 7.3 build 2282），支持 ARM64 与 Universal (x86_64/arm64) 双架构补丁与打包。",
       "download_url": "https://github.com/Bart222333/iStatus"
+    },
+    "BENTV-next": {
+      "version": "0.2.1",
+      "build": 3,
+      "release_date": "2026-12-29",
+      "notes": "macOS/Android WebDAV 同步支持仅填根目录并自动补全 /BENTV/bentv_sync.json，上传前自动 MKCOL 创建目录，连接测试支持根目录回退探测。",
+      "download_url": "https://github.com/Bart222333/app-updates/releases/tag/BENTV-next-v0.2.1",
+      "macos_arm64_url": "https://github.com/Bart222333/app-updates/releases/download/BENTV-next-v0.2.1/BENTV-next-arm64.app.zip",
+      "apk_url": "https://github.com/Bart222333/app-updates/releases/download/BENTV-next-v0.2.1/BENTV-next.apk"
+    },
+    "BenSub": {
+      "version": "1.7.1",
+      "build": 12,
+      "release_date": "2026-12-29",
+      "notes": "macOS/iOS/Android WebDAV 同步新增子目录首段去重保护，避免地址已含 /SubPulse 时重复拼接路径。",
+      "download_url": "https://github.com/Bart222333/app-updates/releases/tag/BenSub-v1.7.1",
+      "macos_arm64_url": "https://github.com/Bart222333/app-updates/releases/download/BenSub-v1.7.1/BenSub-arm64.app.zip",
+      "macos_universal_url": "https://github.com/Bart222333/app-updates/releases/download/BenSub-v1.7.1/BenSub-Universal.app.zip",
+      "apk_url": "https://github.com/Bart222333/app-updates/releases/download/BenSub-v1.7.1/BenSub.apk",
+      "ipa_url": "https://github.com/Bart222333/app-updates/releases/download/BenSub-v1.7.1/BenSub.ipa"
     }
   }
 }
